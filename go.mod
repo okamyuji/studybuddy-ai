@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	fyne.io/fyne/v2 v2.8.4
 	github.com/google/uuid v1.6.0
-	github.com/mattn/go-sqlite3 v1.14.53
+	github.com/mattn/go-sqlite3 v1.14.54
 )
 
 require (
